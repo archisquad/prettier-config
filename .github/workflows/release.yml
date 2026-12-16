@@ -43,7 +43,7 @@ jobs:
 
       - name: Publish to npm
         id: changesets-main
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           version: pnpm exec changeset version
           publish: pnpm exec changeset publish
